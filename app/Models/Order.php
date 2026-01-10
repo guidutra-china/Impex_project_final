@@ -51,6 +51,7 @@ class Order extends Model
     ];
 
     protected $casts = [
+        'status' => 'string',
         'commission_percent' => 'decimal:2',
         'commission_percent_average' => 'decimal:2',
         'total_amount' => 'integer',
